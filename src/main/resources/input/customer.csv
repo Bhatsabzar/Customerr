@@ -1,0 +1,4 @@
+id,first_name,last_name,email,plan_code
+1,Aamir,Khan,aamir@example.com,PLAN_BASIC
+2,Sana,Bhat,sana@example.com,PLAN_PREMIUM
+3,Arif,Ansari,arif@example.com,PLAN_PRO
