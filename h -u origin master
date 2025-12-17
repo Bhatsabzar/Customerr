@@ -1,0 +1,13 @@
+[1mdiff --git a/src/main/java/com/Customerr/Controller/CustomerController.java b/src/main/java/com/Customerr/Controller/CustomerController.java[m
+[1mindex df18af9..0f64ef8 100644[m
+[1m--- a/src/main/java/com/Customerr/Controller/CustomerController.java[m
+[1m+++ b/src/main/java/com/Customerr/Controller/CustomerController.java[m
+[36m@@ -71,4 +71,8 @@[m [mpublic class CustomerController {[m
+         logger.error("fun Error");[m
+         return service.getCustById(id);[m
+    }[m
+[32m+[m
+[32m+[m[32m   public String funta(){[m
+[32m+[m[32m        return "welcome to Git World";[m
+[32m+[m[32m   }[m
+ }[m

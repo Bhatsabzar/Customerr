@@ -71,4 +71,8 @@ public class CustomerController {
         logger.error("fun Error");
         return service.getCustById(id);
    }
+
+   public String funta(){
+        return "welcome to Git World";
+   }
 }
